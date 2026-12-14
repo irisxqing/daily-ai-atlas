@@ -1,5 +1,338 @@
 const archiveZh = [
   {
+    "date": "2026-12-14",
+    "title": "AI Daily Atlas",
+    "meta": "2026年12月14日",
+    "headline": "模型与平台、治理与安全 是今天的 AI 主线",
+    "summary": "今天的 AI 信号主要围绕模型与平台和治理与安全展开。模型 API 与平台入口仍在快速迭代，但重点越来越落到可用性，同时AI 治理与安全共识正在进入更具体的合作和政策场景。头条部分适合先看具体公司动作，深度和观点部分再补充趋势背景与判断框架。",
+    "tags": [
+      "头条",
+      "深度",
+      "观点",
+      "AI产品"
+    ],
+    "items": [
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "OpenAI证明π与e代数独立，只用21页",
+        "dek": "D-1 中美 AI 大公司产品、模型或 API 动作，需要交代主体、动作、背景和影响。",
+        "details": [
+          "这条信号来自 量子位：OpenAI证明π与e代数独立，只用21页。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "量子位: OpenAI证明π与e代数独立，只用21页",
+            "https://www.qbitai.com/2026/12/516837.html"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 Google News AI Models：Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species - MarkTechPost。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "Google News AI Models: Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions ",
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd09PRjJHdW1jcHZrbkFILUp1LXNGS0VRMWgxUll1NURIcEZWMmg3RGFQWURwTTlZc0lxTGpoZWh0MVhqVy0tbGdFN1ZlaU04UEcwRHBsUks5dnBHbk9JMWxDYVprNUJ5UjBZRUZXNDZyY1JiclRIRUZuV3hoeFBMRDcwYmZfcE4xOWlUNVJmMjRiME9LUXVNenpsSVVFd3k5ZEUwbjRBazBWcE1X0gGsAUFVX3lxTE53T09GMkd1bWNwdmtuQUgtSnUtc0ZLRVExaDFSWXU1REhwRlYyaDdEYVBZRHBNOVlzSXFMamhlaHQxWGpXLS1sZ0U3VmVpTThQRzBEcGxSSzl2cEduT0kxbENhWms1QnlSMFlFRlc0NnJjUmJyVEhFRm5XeGh4UExENzBiZl9wTjE5aVQ1UmYyNGIwT0tRdU16emxJVUV3eTlkRTBuNEFrMFZwTVc?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein ",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 TechCrunch AI：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "TechCrunch AI: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former",
+            "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：OpenAI reportedly sees major revenue slowdown",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 TechCrunch AI：OpenAI reportedly sees major revenue slowdown。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "TechCrunch AI: OpenAI reportedly sees major revenue slowdown",
+            "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：Is Anthropic a Millionaire-Maker Stock? - The Motley Fool",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 Google News Anthropic Funding：Is Anthropic a Millionaire-Maker Stock? - The Motley Fool。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "Google News Anthropic Funding: Is Anthropic a Millionaire-Maker Stock? - The Motley Fool",
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXdpZVdURGdlLThtd2Rmckw3SUVYWkFNdGpZSlFGZ3RKaWFYVS01TF9NdjM2OC1qX2c2VVpCZWk5dkh3cmpFMlhiVWcwNDhLSlE2amFuX0F1UzByQnRkS2Rmb2M5SnNDVUlReHAzZVBQQ3B5T2ZyaXhEZVJLT1NFd3UyMmtuU3VB?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "周末窗口｜2026-12-12"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "dek": "D-1 中美 AI 大公司产品、模型或 API 动作，需要交代主体、动作、背景和影响。",
+        "details": [
+          "这条信号来自 量子位：Qwen-SVG离大谱，连声音都能Coding了。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "量子位: Qwen-SVG离大谱，连声音都能Coding了",
+            "https://www.qbitai.com/2026/12/516721.html"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "周末窗口｜2026-12-12"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：Google may have paused its work with data labeling startup Mercor",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 TechCrunch AI：Google may have paused its work with data labeling startup Mercor。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "TechCrunch AI: Google may have paused its work with data labeling startup Mercor",
+            "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "头条",
+        "priority": "high",
+        "title": "AI 信号：AI 信号：SpaceX is building a 64-foot wall around its data center. Will it ",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "这条信号来自 TechCrunch AI：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "TechCrunch AI: SpaceX is building a 64-foot wall around its data center. Will it stop comp",
+            "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "周末窗口｜2026-12-12"
+      },
+      {
+        "section": "深度",
+        "priority": "medium",
+        "title": "Google 搜索框 25 年来首次重设计，转向 AI 多模态交互",
+        "dek": "围绕当下 AI 热门主题做解释性拆解，帮助读者理解技术和产业含义。",
+        "details": [
+          "这条信号来自 Google News AI Models：Google DeepMind Viral Agent Clusters Paper: One of the Coolest Research Works of the Year - 36Kr。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "Google News AI Models: Google DeepMind Viral Agent Clusters Paper: One of the Coolest Rese",
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNm94UEF0NXloMWo5MkdzYWdwcl9VcXZ5bFhweVhFVlQ5S3pRN21QTDBHV3d5d01OY242VW1HSGI1bGVXR1pGdXpFVW5pS3ZWd1Nz?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "周末窗口｜2026-12-12"
+      },
+      {
+        "section": "深度",
+        "priority": "medium",
+        "title": "AI 信号：AI 信号：Chinese robotics firms to showcase advances at CES 2027 as physica",
+        "dek": "围绕当下 AI 热门主题做解释性拆解，帮助读者理解技术和产业含义。",
+        "details": [
+          "这条信号来自 Google News AI Infrastructure：Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage - Global Times。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "Google News AI Infrastructure: Chinese robotics firms to showcase advances at CES 2027 as ",
+            "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYmVieERaZmx0WEJQa0J2T0I1MGxPQUoxMC1oZmxBUUdZTHRVX0ZJRXhRb0tVcUFKOF94a1lIckp0V3NDcFFXVlpNUFJiNExsYkFna0lfX3BjOU5JLUdhX0NR?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "周末窗口｜2026-12-13"
+      },
+      {
+        "section": "观点",
+        "priority": "medium",
+        "title": "AI 信号：AI 信号：Anthropic's Dario Amodei is TIME's Person of the Year",
+        "dek": "AI 领军人物、投资人或深度作者观点，适合帮助读者形成判断框架。",
+        "details": [
+          "这条信号来自 The Rundown AI：Anthropic's Dario Amodei is TIME's Person of the Year。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "The Rundown AI: Anthropic's Dario Amodei is TIME's Person of the Year",
+            "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+          ]
+        ],
+        "sourceDate": "2026-12-11",
+        "freshness": "fallback",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "补位｜发布于 2026-12-11",
+        "freshnessLabelEn": "Fallback | published 2026-12-11",
+        "freshnessLabel": "补位｜发布于 2026-12-11"
+      },
+      {
+        "section": "观点",
+        "priority": "medium",
+        "title": "AI 信号：AI 信号：⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "dek": "近期行业报告或研究材料，适合补充产业全景、企业采用和未来应用判断。",
+        "details": [
+          "这条信号来自 Latent Space：⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify。从摘要看，事件本身指向一个更大的趋势：AI 公司正在把竞争重点从“发布一个模型或功能”，推进到用户入口、企业工作流、垂直行业落地和生态合作。",
+          "需要注意的是，公开 RSS 摘要通常不能覆盖全部细节，尤其是金额、客户、技术指标或发布时间。这里把它纳入日报，是因为它与今天其他来源共同指向相似方向，适合作为进一步阅读和判断的入口。",
+          "对产品和战略判断来说，关键问题是它能否改变真实使用频率，而不只是制造短期关注。后续可以继续看是否出现官方案例、开发者采用、客户复购或资本继续跟进。"
+        ],
+        "why": "它值得关注，是因为这类信号能帮助判断 AI 注意力正在流向模型能力、产品入口还是行业落地。",
+        "links": [
+          [
+            "Latent Space: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+            "https://latent.space/p/apify/"
+          ]
+        ],
+        "sourceDate": "2026-12-09",
+        "freshness": "fallback",
+        "regionPriority": "global_major",
+        "freshnessLabelZh": "补位｜发布于 2026-12-09",
+        "freshnessLabelEn": "Fallback | published 2026-12-09",
+        "freshnessLabel": "补位｜发布于 2026-12-09",
+        "media": {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+          "alt": "AI 信号：AI 信号：⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "caption": "Latent Space",
+          "href": "https://latent.space/p/apify/"
+        }
+      },
+      {
+        "section": "每日词条",
+        "priority": "learning",
+        "title": "AI 编码 Agent",
+        "dek": "能读代码、改代码、跑测试，并参与软件工程流程的 AI Agent。",
+        "details": [
+          "AI 编码 Agent 不只是帮你补全一行代码，而是可以理解代码库上下文、拆解开发任务、修改多个文件、运行测试并根据报错继续修正。它更像一个能协作的初级工程师，而不是一个代码搜索框。",
+          "判断这类产品时，要看它能否接入真实代码仓库、是否有权限边界、能不能解释修改原因，以及企业是否愿意把它放进安全和审计要求更高的开发流程。"
+        ],
+        "why": "它是 AI 进入企业生产力最清晰的入口之一，也会影响软件团队的组织方式和成本结构。",
+        "links": [
+          [
+            "Google News AI Reports: Influencer Marketing Benchmark Report 2026 - Influencer Marketing ",
+            "https://news.google.com/rss/articles/CBMifkFVX3lxTE90LUhienBHOG0zWHlkNXoyWHJWOGZzSndIVTJNTkMwVmY1MThmOUNzQl8yVV8xd01GaDluNXdpTmdwVjRaS3llcFgwRmR6SmEwMmIzM2VqWGxVcTRXcTdpR0FQazhnbEo5R2JocExLMGNhX2FtdnNPM2V4dF96dw?oc=5"
+          ]
+        ],
+        "sourceDate": "",
+        "freshness": "",
+        "regionPriority": "",
+        "freshnessLabelZh": "",
+        "freshnessLabelEn": "",
+        "freshnessLabel": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "AI Daily Atlas",
     "meta": "2026年12月10日",
@@ -39085,6 +39418,339 @@ const archiveZh = [
 ];
 
 const archiveEn = [
+  {
+    "date": "2026-12-14",
+    "title": "AI Daily Atlas",
+    "meta": "December 14, 2026",
+    "headline": "models and platforms plus governance and safety shape today’s AI map",
+    "summary": "The main signal today is models and platforms plus governance and safety. models, APIs, and platform entry points are still moving quickly, with usability becoming the key test At the same time, AI governance and safety are moving into more concrete institutional and policy settings. The headline section is best read for concrete company moves, while deep dives and perspectives add trend context.",
+    "tags": [
+      "Headlines",
+      "Deep Dive",
+      "Views",
+      "AI Products"
+    ],
+    "items": [
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "OpenAI证明π与e代数独立，只用21页",
+        "dek": "D-1 中美 AI 大公司产品、模型或 API 动作，需要交代主体、动作、背景和影响。",
+        "details": [
+          "This signal comes from 量子位：OpenAI证明π与e代数独立，只用21页. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "量子位: OpenAI证明π与e代数独立，只用21页",
+            "https://www.qbitai.com/2026/12/516837.html"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species - MarkTechPost",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from Google News AI Models：Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species - MarkTechPost. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "Google News AI Models: Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions ",
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd09PRjJHdW1jcHZrbkFILUp1LXNGS0VRMWgxUll1NURIcEZWMmg3RGFQWURwTTlZc0lxTGpoZWh0MVhqVy0tbGdFN1ZlaU04UEcwRHBsUks5dnBHbk9JMWxDYVprNUJ5UjBZRUZXNDZyY1JiclRIRUZuV3hoeFBMRDcwYmZfcE4xOWlUNVJmMjRiME9LUXVNenpsSVVFd3k5ZEUwbjRBazBWcE1X0gGsAUFVX3lxTE53T09GMkd1bWNwdmtuQUgtSnUtc0ZLRVExaDFSWXU1REhwRlYyaDdEYVBZRHBNOVlzSXFMamhlaHQxWGpXLS1sZ0U3VmVpTThQRzBEcGxSSzl2cEduT0kxbENhWms1QnlSMFlFRlc0NnJjUmJyVEhFRm5XeGh4UExENzBiZl9wTjE5aVQ1UmYyNGIwT0tRdU16emxJVUV3eTlkRTBuNEFrMFZwTVc?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from TechCrunch AI：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "TechCrunch AI: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former",
+            "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from TechCrunch AI：OpenAI reportedly sees major revenue slowdown. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "TechCrunch AI: OpenAI reportedly sees major revenue slowdown",
+            "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "Is Anthropic a Millionaire-Maker Stock? - The Motley Fool",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from Google News Anthropic Funding：Is Anthropic a Millionaire-Maker Stock? - The Motley Fool. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "Google News Anthropic Funding: Is Anthropic a Millionaire-Maker Stock? - The Motley Fool",
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXdpZVdURGdlLThtd2Rmckw3SUVYWkFNdGpZSlFGZ3RKaWFYVS01TF9NdjM2OC1qX2c2VVpCZWk5dkh3cmpFMlhiVWcwNDhLSlE2amFuX0F1UzByQnRkS2Rmb2M5SnNDVUlReHAzZVBQQ3B5T2ZyaXhEZVJLT1NFd3UyMmtuU3VB?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "Weekend window | 2026-12-12"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "dek": "D-1 中美 AI 大公司产品、模型或 API 动作，需要交代主体、动作、背景和影响。",
+        "details": [
+          "This signal comes from 量子位：Qwen-SVG离大谱，连声音都能Coding了. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "量子位: Qwen-SVG离大谱，连声音都能Coding了",
+            "https://www.qbitai.com/2026/12/516721.html"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "Weekend window | 2026-12-12"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from TechCrunch AI：Google may have paused its work with data labeling startup Mercor. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "TechCrunch AI: Google may have paused its work with data labeling startup Mercor",
+            "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Headlines",
+        "priority": "high",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "dek": "D-1 中美 AI 大公司或产业链重要信号，需要快速说明发生了什么，并补足影响和后续观察点。",
+        "details": [
+          "This signal comes from TechCrunch AI：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "TechCrunch AI: SpaceX is building a 64-foot wall around its data center. Will it stop comp",
+            "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "Weekend window | 2026-12-12"
+      },
+      {
+        "section": "Deep Dive",
+        "priority": "medium",
+        "title": "Google DeepMind Viral Agent Clusters Paper: One of the Coolest Research Works of the Year - 36Kr",
+        "dek": "围绕当下 AI 热门主题做解释性拆解，帮助读者理解技术和产业含义。",
+        "details": [
+          "This signal comes from Google News AI Models：Google DeepMind Viral Agent Clusters Paper: One of the Coolest Research Works of the Year - 36Kr. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "Google News AI Models: Google DeepMind Viral Agent Clusters Paper: One of the Coolest Rese",
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNm94UEF0NXloMWo5MkdzYWdwcl9VcXZ5bFhweVhFVlQ5S3pRN21QTDBHV3d5d01OY242VW1HSGI1bGVXR1pGdXpFVW5pS3ZWd1Nz?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-12",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-12",
+        "freshnessLabelEn": "Weekend window | 2026-12-12",
+        "freshnessLabel": "Weekend window | 2026-12-12"
+      },
+      {
+        "section": "Deep Dive",
+        "priority": "medium",
+        "title": "Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage - Global Times",
+        "dek": "围绕当下 AI 热门主题做解释性拆解，帮助读者理解技术和产业含义。",
+        "details": [
+          "This signal comes from Google News AI Infrastructure：Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage - Global Times. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "Google News AI Infrastructure: Chinese robotics firms to showcase advances at CES 2027 as ",
+            "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYmVieERaZmx0WEJQa0J2T0I1MGxPQUoxMC1oZmxBUUdZTHRVX0ZJRXhRb0tVcUFKOF94a1lIckp0V3NDcFFXVlpNUFJiNExsYkFna0lfX3BjOU5JLUdhX0NR?oc=5"
+          ]
+        ],
+        "sourceDate": "2026-12-13",
+        "freshness": "d-1",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "周末窗口｜2026-12-13",
+        "freshnessLabelEn": "Weekend window | 2026-12-13",
+        "freshnessLabel": "Weekend window | 2026-12-13"
+      },
+      {
+        "section": "Views",
+        "priority": "medium",
+        "title": "Anthropic's Dario Amodei is TIME's Person of the Year",
+        "dek": "AI 领军人物、投资人或深度作者观点，适合帮助读者形成判断框架。",
+        "details": [
+          "This signal comes from The Rundown AI：Anthropic's Dario Amodei is TIME's Person of the Year. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "The Rundown AI: Anthropic's Dario Amodei is TIME's Person of the Year",
+            "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+          ]
+        ],
+        "sourceDate": "2026-12-11",
+        "freshness": "fallback",
+        "regionPriority": "primary_market",
+        "freshnessLabelZh": "补位｜发布于 2026-12-11",
+        "freshnessLabelEn": "Fallback | published 2026-12-11",
+        "freshnessLabel": "Fallback | published 2026-12-11"
+      },
+      {
+        "section": "Views",
+        "priority": "medium",
+        "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "dek": "近期行业报告或研究材料，适合补充产业全景、企业采用和未来应用判断。",
+        "details": [
+          "This signal comes from Latent Space：⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify. Based on the public summary, it points to a broader shift: AI companies are moving competition from standalone model or feature launches toward user entry points, enterprise workflows, vertical deployment, and ecosystem partnerships.",
+          "One caveat: public RSS summaries often miss full details such as exact amounts, customers, benchmarks, or launch timing. It is included because it aligns with other signals in today’s source pack and is useful as a starting point for deeper reading.",
+          "For product and strategy judgment, the key question is whether it changes real usage frequency rather than creating short-term attention. Follow-up signals include official case studies, developer adoption, customer repeat usage, or continued capital interest."
+        ],
+        "why": "It matters because signals like this help identify whether AI attention is shifting toward model capability, product distribution, or industry deployment.",
+        "links": [
+          [
+            "Latent Space: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+            "https://latent.space/p/apify/"
+          ]
+        ],
+        "sourceDate": "2026-12-09",
+        "freshness": "fallback",
+        "regionPriority": "global_major",
+        "freshnessLabelZh": "补位｜发布于 2026-12-09",
+        "freshnessLabelEn": "Fallback | published 2026-12-09",
+        "freshnessLabel": "Fallback | published 2026-12-09",
+        "media": {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+          "alt": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "caption": "Latent Space",
+          "href": "https://latent.space/p/apify/"
+        }
+      },
+      {
+        "section": "AI Term",
+        "priority": "learning",
+        "title": "AI Coding Agent",
+        "dek": "An AI agent that can read code, modify code, run tests, and participate in software workflows.",
+        "details": [
+          "An AI coding agent goes beyond line completion. It can understand a codebase, break down tasks, edit multiple files, run tests, and iterate on failures.",
+          "The key adoption questions are repository access, permission boundaries, explainability, and whether enterprises trust it inside audited engineering workflows."
+        ],
+        "why": "It is one of the clearest entry points for AI productivity and may reshape software team structure and cost.",
+        "links": [
+          [
+            "Google News AI Reports: Influencer Marketing Benchmark Report 2026 - Influencer Marketing ",
+            "https://news.google.com/rss/articles/CBMifkFVX3lxTE90LUhienBHOG0zWHlkNXoyWHJWOGZzSndIVTJNTkMwVmY1MThmOUNzQl8yVV8xd01GaDluNXdpTmdwVjRaS3llcFgwRmR6SmEwMmIzM2VqWGxVcTRXcTdpR0FQazhnbEo5R2JocExLMGNhX2FtdnNPM2V4dF96dw?oc=5"
+          ]
+        ],
+        "sourceDate": "",
+        "freshness": "",
+        "regionPriority": "",
+        "freshnessLabelZh": "",
+        "freshnessLabelEn": "",
+        "freshnessLabel": ""
+      }
+    ]
+  },
   {
     "date": "2026-12-10",
     "title": "AI Daily Atlas",
